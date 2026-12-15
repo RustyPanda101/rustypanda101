@@ -1,82 +1,28 @@
-<h1 align="center">Hi 👋, I'm Rusty!</h1>
-<h3 align="center">🖥️ CS Student | Software Engineer</h3>
+# Hi, I'm Aditya
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=Building+systems.;Computer+vision;Raft+consensus;Chaos+testing;Distributed+systems" alt="Typing SVG" />
-</p>
+Computer science student, graduating in 2027. I go by Rusty on here.
 
----
+I'm interested in how core systems work underneath: how databases store and index data, how servers handle thousands of connections, and what happens when a process dies halfway through a write. I learn best by building a small version of the thing and measuring it against the real one.
 
-### 🧠 About Me
+I mostly work on databases, backend services and systems programming.
 
-- 🎓 B.Tech Computer Science, VIT-AP (2023–2027)
-- 🛠️ Focused on **Machine Learning, Backend Development, Distributed Systems**
-- 🚧 Currently building :
-- - For Public : Distributed Job Schedulers, Redis compatible KV store
-  - For myself : linux util tools for fun
-- 🏆 Competitive programmer — i suck at comp. programming :-D
-- 🌐 Portfolio: [rusty-portfolio-website.vercel.app](https://rusty-portfolio-website.vercel.app/)
+### Projects
 
----
+- **[gredis](https://github.com/RustyPanda101/gredis)**: a Redis-compatible in-memory database in C++20. It has an epoll event loop, a hash table with incremental rehashing, sorted sets on an AVL tree, and checksummed snapshots. Benchmarked against Valkey, including the workloads where it loses.
+- **[flowww](https://github.com/RustyPanda101/flowww)**: a RAFT-inspired optical flow model in PyTorch, trained on FlyingChairs and evaluated on MPI Sintel.
 
-### 📫 Let's Connect
+### Working on
+- Improving **[flowww](https://github.com/RustyPanda101/flowww)** and **[gredis](https://github.com/RustyPanda101/gredis)**
+- A Discord bot in Java (LangChain4j) that turns messages like "meeting at 4pm on 29th December" into calendar events
+- A RAG-based tool that checks ML papers against the NeurIPS Paper Checklist
 
-<p align="left">
-<a href="YOUR_EMAIL_OR_LINKEDIN_HERE" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-rusty--portfolio--website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="portfolio"/>
-</a>
-</p>
 
----
+### Tools I use
 
-### 💻 Tech Stack
+- **Languages:** C++, Java, Python, Bash
+- **Backend:** Spring Boot, Kafka, Docker, Linux
+- **Databases:** PostgreSQL, MySQL, Redis, MongoDB
 
-<p align="left">
-  <img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-  <img src="https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-</p>
+### Contact
 
-#### ⚙️ Systems & Backend
-<p align="left">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/gRPC-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Podman-892CA0?style=for-the-badge&logo=podman&logoColor=white" />
-</p>
-
-#### 🤖 ML / CV
-<p align="left">
-  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=RustyPanda101&theme=radical&hide_border=false&include_all_commits=false&count_private=false" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=RustyPanda101&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=radical&hide_border=false" />
-</p>
-
----
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rustypanda101&icon=0&color=brightgreen&label=Profile+Views" alt="profile views"/>
-</p>
----
-<p align="center">
-  <i>Building systems one commit at a time.</i>
-</p>
+[LinkedIn](https://linkedin.com/in/aditya-prasoon-083837250/) · [Email](mailto:work.adityaprasoon@gmail.com)
