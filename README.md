@@ -18,8 +18,8 @@ I mostly work on databases, backend services and systems programming.
 
 ### Working on
 - Improving **[flowww](https://github.com/RustyPanda101/flowww)** and **[gredis](https://github.com/RustyPanda101/gredis)**
-- A RAG-based tool that checks ML papers against the NeurIPS Paper Checklist
-- A Discord bot in Java (LangChain4j) that turns messages like "meeting at 4pm on 29th December" into calendar events
+- **[motomoto](https://wip-ap.vercel.app/)**: A RAG-based tool that checks ML papers against the NeurIPS Paper Checklist [WORK IN PROGRESS]
+- A Discord bot in Java that turns messages like "meeting at 4pm on 29th December" into calendar events
 
 
 ### Tools I use
