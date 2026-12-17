@@ -9,7 +9,12 @@ I mostly work on databases, backend services and systems programming.
 ### Projects
 
 - **[gredis](https://github.com/RustyPanda101/gredis)**: a Redis-compatible in-memory database in C++20. It has an epoll event loop, a hash table with incremental rehashing, sorted sets on an AVL tree, and checksummed snapshots. Benchmarked against Valkey, including the workloads where it loses.
-- **[flowww](https://github.com/RustyPanda101/flowww)**: a RAFT-inspired optical flow model in PyTorch, trained on FlyingChairs and evaluated on MPI Sintel.
+- **[flowww](https://github.com/RustyPanda101/flowww)**: a 4.46M-parameter, RAFT-inspired optical flow model in PyTorch. Trained only on FlyingChairs, it reaches 2.91 px error on Sintel clean and 4.26 px on Sintel final.
+
+### Side projects
+
+- **[Lowfy](https://lowfy.vercel.app/)**: a lo-fi music library built from selected YouTube channels
+- **[Imagine](https://imagine-project.vercel.app/)**: turns a floor plan into a 3D model
 
 ### Working on
 - Improving **[flowww](https://github.com/RustyPanda101/flowww)** and **[gredis](https://github.com/RustyPanda101/gredis)**
